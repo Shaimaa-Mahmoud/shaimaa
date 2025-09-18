@@ -1,0 +1,39 @@
+#calculator-container {
+    display: flex;
+    flex-direction: column;
+    background-color: royalblue;
+    width: fit-content;
+    padding: 20px;
+    align-items: center;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+#display-area {
+    background-color: rgb(218, 221, 223);
+    width: 350px;
+    height: 70px;
+    overflow-x: auto;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    font-size: 36px;
+}
+.calculator-row {
+    margin: 5px auto;
+}
+.calculator-row button {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 5px;
+    background-color: rgb(110, 183, 110);
+    color: #fff;
+}
+.calculator-row button:hover {
+    background-color: rgb(84, 138, 84);
+    cursor: pointer;
+}
